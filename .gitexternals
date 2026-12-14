@@ -47,10 +47,6 @@
 	path = profilesearch
 	url = https://github.com/cilt-uct/profilesearch.git
 	branch = 23.x
-[external "spml"]
-	path = spml
-	url = https://github.com/cilt-uct/spml.git
-	branch = 23.x
 [external "profilewow"]
 	path = profilewow
 	url = https://github.com/cilt-uct/profileWOW.git

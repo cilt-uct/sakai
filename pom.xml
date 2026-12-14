@@ -128,7 +128,6 @@
                 <module>uct-quartz</module>
                 <module>uct-site-manage</module>
                 <module>profilesearch</module>
-                <module>spml</module>
                 <module>profilewow</module>
 
                 <!-- contrib -->
